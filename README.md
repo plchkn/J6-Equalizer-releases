@@ -1,10 +1,10 @@
-<p align="center"><img src="images/equalizer.png" width="726" alt="Логотип Equalizer"></p>
+<p align="center"><img src="images/equalizer.png" width="426" alt="Логотип Equalizer"></p>
 
 # Инструкция Equalizer
 
 Приложение проверялось на ГУ Jeland J6 (Android 12)
 
-[Установка на Jeland J6](#установка-на-jeland-j6) · [Скачать APK](https://github.com/plchkn/J6-Equalizer-releases/releases/latest)
+[Скачать APK](https://github.com/plchkn/J6-Equalizer-releases/releases/latest)
 
 ## Возможности
 
@@ -14,31 +14,32 @@
 - **Автозапуск.** Выбранный пресет можно применять автоматически при запуске головного устройства.
 - **Обновления.** Проверяйте и скачивайте новые версии из настроек приложения.
 
-## Пять оформлений
+<details>
+<summary>Пять оформлений</summary>
 
 ### Классический
 
-<img src="images/guide/classic.png" width="726" alt="Классический">
+<img src="images/guide/classic.png" width="326" alt="Классический">
 
 ### Современный
 
-<img src="images/guide/modern.png" width="726" alt="Современный">
+<img src="images/guide/modern.png" width="326" alt="Современный">
 
 ### Студия
 
-<img src="images/guide/studio.png" width="726" alt="Студия">
+<img src="images/guide/studio.png" width="326" alt="Студия">
 
 ### Ночной контур
 
-<img src="images/guide/night.png" width="726" alt="Ночной контур">
+<img src="images/guide/night.png" width="326" alt="Ночной контур">
 
 ### Моно
 
-<img src="images/guide/mono.png" width="726" alt="Моно">
+<img src="images/guide/mono.png" width="326" alt="Моно">
+</details>
 
-## Установка на Jeland J6
-
-Установить Equalizer на головное устройство (ГУ) можно с ноутбука через ADB. Если под рукой только Android-телефон с поддержкой USB OTG, для него ниже приведён отдельный способ. Выполняйте установку на стоянке.
+<details>
+<summary>Установка на Jeland J6</summary>
 
 ### 1. Включите USB-отладку на ГУ
 
@@ -103,4 +104,5 @@
 
 Этот способ описан разработчиком Bugjaeger. На Jeland J6 он отдельно не проверялся. [Пошаговая инструкция с картинками](https://sisik.eu/blog/android/bugjaeger/sideload-apk-files).
 
+</details>
 </details>
